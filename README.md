@@ -7,5 +7,5 @@ and act as real as possible.
 Included in the library are a few assets that will help with simple
 animations.
 
-Some documentation is available [](./docs/index.html "here").
+Some documentation is available [here](./docs).
 
