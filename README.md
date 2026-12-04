@@ -7,5 +7,5 @@ and act as real as possible.
 Included in the library are a few assets that will help with simple
 animations.
 
-Some documentation is available [here](./docs).
+Some documentation is available [here](https://glenl.github.io/gearbox-nodes/).
 
