@@ -13,9 +13,9 @@ objects.
 
 A math ($a^2 + b^2 = c^2$) test.
 
-$$
+``` math
 D_{pitch} = m \times z
-$$
+```
 
 ## Quick Links
 
