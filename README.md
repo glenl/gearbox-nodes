@@ -7,6 +7,4 @@ and act as real as possible.
 Included in the library are a few assets that will help with simple
 animations.
 
-![An image of a spur gear](gearbox@5.3_thumbnails/Nodetree/spur-gear.webp "The spur gear")
-
 

@@ -1,3 +1,9 @@
+---
+title: Overview
+layout: default
+nav_order: 1
+---
+
 # Gearbox Geometry Nodes
 
 Gearbox is a Blender asset library providing geometry nodes that generate gear
