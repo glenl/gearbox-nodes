@@ -13,9 +13,9 @@ objects.
 
 A math test.
 
-``` math
+$$
 D_{pitch} = m \times z
-```
+$$
 
 ## Quick Links
 
