@@ -19,4 +19,4 @@ $$
 
 ## Quick Links
 
-* [Working notes](./working-notes.html)
+* [Working notes](docs/working-notes.html)
