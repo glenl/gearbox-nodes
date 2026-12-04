@@ -11,7 +11,7 @@ objects.
 
 ## Overview
 
-A math test.
+A math ($a^2 + b^2 = c^2$) test.
 
 $$
 D_{pitch} = m \times z
@@ -19,4 +19,4 @@ $$
 
 ## Quick Links
 
-* [Working notes](docs/working-notes.html)
+* [Working notes](docs/working-notes.md)
